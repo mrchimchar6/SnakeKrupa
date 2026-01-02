@@ -282,7 +282,7 @@ window.onload = function() {
             context.fillRect(0, 0, canvas.width, canvas.height);
             context.fillStyle = "#f7e697"; // Matches skin/yellow theme
             context.font = "24px Verdana";
-            drawCenterText("PRESS ANY KEY TO START", 0, canvas.height/2, canvas.width);
+            drawCenterText("Try Again", 0, canvas.height/2, canvas.width);
         }
     }
     
@@ -367,4 +367,5 @@ window.onload = function() {
     }
     
     init();
+
 };
